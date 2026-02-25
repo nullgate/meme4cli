@@ -1,0 +1,24 @@
+{
+  "name": "meme4cli",
+  "version": "0.1.0",
+  "description": "Cross-session memory for AI agents — CLI tool",
+  "type": "module",
+  "bin": {
+    "meme4cli": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "bun build src/index.ts --outdir dist --target bun",
+    "dev": "bun run src/index.ts"
+  },
+  "optionalDependencies": {
+    "mysql2": "^3.11.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0"
+  },
+  "license": "MIT",
+  "author": "nullgate",
+  "dependencies": {
+    "opencode-ai": "^1.2.10"
+  }
+}
